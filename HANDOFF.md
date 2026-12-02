@@ -5,6 +5,8 @@
 
 ## ★ CHECKPOINT 25 พ.ย. 2026 — ส่งฉบับแก้รอบพิจารณาเบื้องต้นแล้ว รอการประเมิน (ส่งครั้งแรก 22 พ.ย.; อ่านส่วนนี้ก่อน ส่วนที่ 1–7 ด้านล่างเป็นบันทึก 14 ต.ค. ที่ล้าสมัยบางส่วน)
 
+- **2 ธ.ค. 2026: เพิ่มผู้นิพนธ์ร่วม** ผศ. ดร.ชานินทร์ จูฉิม (Chanin Joochim, อาจารย์ที่ปรึกษา, สังกัดเดียวกัน) — บรรณาธิการอนุญาตครั้งเดียว แก้ได้เฉพาะรายชื่อ/สังกัด **หลังจากนี้เปลี่ยนรายชื่อผู้นิพนธ์ไม่ได้อีก** · ต้นฉบับ **v17** (`paper/make-v17.py`) ชุดส่ง `Desktop\BLEGS_KMUTNB\7_Author_Update_2026-12-02\` (ส่งภายใน 8 ธ.ค. 2569) ·
+  บทความไม่ใช่ผู้นิพนธ์คนเดียวแล้ว: คำประกาศการมีส่วนร่วมมีสองคน รอบถัดไปแก้ต่อจาก v17
 - **25 พ.ย. 2026 20:10 ส่งฉบับแก้รอบพิจารณาเบื้องต้นแล้ว** ในกระทู้ Discussion "พิจารณาเบื้องต้น … 88_272060" เดิม (ช่อง Message ข้อความสั้น + Upload File):
   ต้นฉบับ **v16** = `88_272060_revised.docx` + `.pdf` (ตรงทุกไบต์กับ `paper/manuscript/submission/BLEGS_KMUTNB_2026-11-25_v16.docx/.pdf`)
   พร้อม Figure1–5.jpg และ Table1–4.jpg (ตรงกับ `paper/figures/export` และ `paper/tables/export`) · ชุดไฟล์ `Desktop\BLEGS_KMUTNB\6_Revision_1_2026-11-25\`
@@ -14,11 +16,11 @@
   ไฟล์จริงที่ส่ง: `OneDrive\Desktop\BLEGS_KMUTNB\4_Submission_Package_2026-11-22\` (ฉบับปิดชื่อ .docx/.pdf = Article Text, Figure1–5 + Table1–4 .jpg = Other,
   ThaiJO_Metadata.txt, หน้าสรุปแผน) · สำเนาใน repo: `paper/manuscript/submission/BLEGS_KMUTNB_2026-11-22_v14*.docx/.pdf` · git tag `submission-1`
 - **ต้นทางความจริงเปลี่ยนแล้ว:** ตั้งแต่ v6 ต้นฉบับคือไฟล์ .docx (สร้างต่อกันด้วย `paper/make-v6.py` … `make-v14.py` ทีละขั้นจาก v5)
-  ไม่ใช่ `paper/manuscript/drafts/*.md` อีกต่อไป (drafts ยังเป็นแม่แบบเดิม/IEEE และยังมีการทดลองพื้นผิวจริงที่ตัดออกแล้ว) — แก้รอบถัดไปให้ต่อจาก **v16** (ไฟล์ล่าสุดที่ส่ง) เป็น v17
+  ไม่ใช่ `paper/manuscript/drafts/*.md` อีกต่อไป (drafts ยังเป็นแม่แบบเดิม/IEEE และยังมีการทดลองพื้นผิวจริงที่ตัดออกแล้ว) — แก้รอบถัดไปให้ต่อจาก **v17** (ไฟล์ล่าสุดที่ส่ง) เป็น v18
 - **ประวัติรุ่นและเหตุผลทุกการแก้:** `paper/manuscript/submission/NEW_TEMPLATE_PLAN.md` · ขั้นตอน ThaiJO: `SUBMISSION_CHECKLIST.md`
 - **เมื่อได้ผลประเมิน:** ห้ามกด New Submission → Review → Revisions (หรือตอบในกระทู้ Discussion ที่บรรณาธิการเปิด: Message + Upload File) ·
   วารสารนี้ขอ **ฉบับมีชื่อ** ในไฟล์ template (รอบพิจารณาเบื้องต้น) — ปิดชื่อเฉพาะเมื่อวารสารขอ (`python paper/anonymize-docx.py SRC DST`) ·
-  ถ้าชื่อเรื่อง/บทคัดย่อ/อ้างอิงเปลี่ยน รัน `python paper/make-thaijo-metadata.py SRC OUT.txt PAGES` · ทำชุดไฟล์ใหม่ในโฟลเดอร์เลขใหม่บน Desktop (ถัดไป `7_…`) · แนบตารางสรุปการแก้ไข (Other)
+  ถ้าชื่อเรื่อง/บทคัดย่อ/อ้างอิงเปลี่ยน รัน `python paper/make-thaijo-metadata.py SRC OUT.txt PAGES` · ทำชุดไฟล์ใหม่ในโฟลเดอร์เลขใหม่บน Desktop (ถัดไป `8_…`) · แนบตารางสรุปการแก้ไข (Other)
 - **กติกาผู้นิพนธ์ที่ยังมีผล:** ไม่ย่อข้อความของผู้นิพนธ์ (แก้คำผิดได้) · ตาราง/รูปคงไว้ · v5 ใน `1_Manuscript\v5_master_DO-NOT-EDIT\` ห้ามแตะ ·
   ไฟล์ที่ผู้นิพนธ์ทบทวนแล้วคือต้นฉบับหลัก ห้ามสร้างทับ · PDF เฉพาะเมื่อขอ · commit+push ได้เลยไม่ต้องถาม
 
